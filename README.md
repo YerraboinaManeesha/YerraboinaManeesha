@@ -3,7 +3,7 @@
 
 <p>
   <a href="https://maneesha-portfolio-psi.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-1A535C?style=for-the-badge&logo=googlechrome&logoColor=white" /></a>
-  <a href="https://github.com/YerraboinaManeesha/YerraboinaManeesha/raw/main/resume.pdf"><img src="https://img.shields.io/badge/Resume-4ECDC4?style=for-the-badge&logo=readdotcv&logoColor=white" /></a>
+  <a href="https://github.com/YerraboinaManeesha/YerraboinaManeesha/blob/main/resume.pdf"><img src="https://img.shields.io/badge/Resume-4ECDC4?style=for-the-badge&logo=readdotcv&logoColor=white" /></a>
   <a href="https://www.linkedin.com/in/yerraboina-maneesha"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
 </p>
 </div>
