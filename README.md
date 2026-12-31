@@ -122,7 +122,8 @@ Task management app with user authentication and password reset.
 <td width="33%" valign="top">
 
 **🎓 Student Grade Calculator**
-A web app for calculating student grades.
+Calculates total marks, percentage, grade and pass/fail result for up to 20 subjects.
+`Python` `Django` `HTML5` `CSS3`
 [🔗&nbsp;Live&nbsp;Demo](https://student-grade-calculator-ihmd.onrender.com)
 
 </td>
