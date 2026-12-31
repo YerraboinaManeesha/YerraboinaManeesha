@@ -121,10 +121,9 @@ Task management app with user authentication and password reset.
 <tr>
 <td width="33%" valign="top">
 
-**🌐 Portfolio Website**
-Personal site with dark/light theme, particle background, and scroll animations.
-`HTML5` `CSS3` `JavaScript`
-[🔗&nbsp;Live&nbsp;Demo](https://yerraboinamaneesha.github.io/my-portfolio/)
+**🎓 Student Grade Calculator**
+A web app for calculating student grades.
+[🔗&nbsp;Live&nbsp;Demo](https://student-grade-calculator-ihmd.onrender.com)
 
 </td>
 <td width="33%" valign="top">
