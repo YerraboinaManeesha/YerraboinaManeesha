@@ -67,7 +67,7 @@
 **💬 VYBE**
 Real-time chat app with direct and group messaging, plus voice and video calls.
 `React` `Node.js` `Express` `MongoDB` `Socket.IO` `WebRTC`<br/>
-[🔗&nbsp;Live&nbsp;Demo](https://vybe-z326.onrender.com) · [💻&nbsp;Code](https://github.com/YerraboinaManeesha/Syntecxhub_VYBE)
+[🔗&nbsp;Live&nbsp;Demo](https://vybe-z326.onrender.com)
 
 </td>
 <td width="33%" valign="top">
@@ -75,7 +75,7 @@ Real-time chat app with direct and group messaging, plus voice and video calls.
 **📝 Inkora**
 Blog platform with likes, comments, replies and an admin dashboard.
 `React` `Tailwind CSS` `Node.js` `Express` `MongoDB` `JWT`<br/>
-[🔗&nbsp;Live&nbsp;Demo](https://inkora-pf64.onrender.com) · [💻&nbsp;Code](https://github.com/YerraboinaManeesha/Inkora)
+[🔗&nbsp;Live&nbsp;Demo](https://inkora-pf64.onrender.com)
 
 </td>
 <td width="33%" valign="top">
@@ -83,7 +83,7 @@ Blog platform with likes, comments, replies and an admin dashboard.
 **☕ CaféNova**
 Café ordering platform with an admin panel for menu and order management.
 `HTML5/CSS3/JS` `Node.js` `Express` `MongoDB` `JWT`<br/>
-[🔗&nbsp;Live&nbsp;Demo](https://cafenova-blx4.onrender.com) · [💻&nbsp;Code](https://github.com/YerraboinaManeesha/CafeNova)
+[🔗&nbsp;Live&nbsp;Demo](https://cafenova-blx4.onrender.com)
 
 </td>
 </tr>
@@ -93,7 +93,7 @@ Café ordering platform with an admin panel for menu and order management.
 **✈️ PlanMyTrip AI**
 AI travel planner with live weather, a budget dashboard and PDF export.
 `Python` `Streamlit` `Groq` `Tavily` `Plotly`<br/>
-[🔗&nbsp;Live&nbsp;Demo](https://planmytrip-ai.streamlit.app/) · [💻&nbsp;Code](https://github.com/YerraboinaManeesha/PlanMyTrip-AI)
+[🔗&nbsp;Live&nbsp;Demo](https://planmytrip-ai.streamlit.app/)
 
 </td>
 <td width="33%" valign="top">
@@ -101,7 +101,7 @@ AI travel planner with live weather, a budget dashboard and PDF export.
 **📄 AI Resume Analyser**
 Scores resumes, suggests improvements and compares them with a job description.
 `React` `Vite` `Node.js` `Express` `Gemini API`<br/>
-[🔗&nbsp;Live&nbsp;Demo](https://ai-resume-analyzer-1-yx17.onrender.com) · [💻&nbsp;Code](https://github.com/YerraboinaManeesha/AI-Resume-Analyzer)
+[🔗&nbsp;Live&nbsp;Demo](https://ai-resume-analyzer-1-yx17.onrender.com)
 
 </td>
 <td width="33%" valign="top">
@@ -109,7 +109,7 @@ Scores resumes, suggests improvements and compares them with a job description.
 **✅ TaskFlow**
 Task management app with user authentication and password reset.
 `React` `Vite` `FastAPI` `MongoDB Atlas`<br/>
-[🔗&nbsp;Live&nbsp;Demo](https://taskflow-app-8b7p.onrender.com) · [💻&nbsp;Code](https://github.com/YerraboinaManeesha/TaskFlow)
+[🔗&nbsp;Live&nbsp;Demo](https://taskflow-app-8b7p.onrender.com)
 
 </td>
 </tr>
