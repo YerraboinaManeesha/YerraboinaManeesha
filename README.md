@@ -1,19 +1,25 @@
 <div align="center">
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=28&duration=3000&pause=1000&color=1A535C&center=true&vCenter=true&width=600&lines=Hi%2C+I'm+Maneesha+Yerraboina+%F0%9F%91%8B;Aspiring+Web+Developer;React+%26+MERN+Stack+Enthusiast;Always+Learning%2C+Always+Building" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=28&duration=3000&pause=1000&color=1A535C&center=true&vCenter=true&width=600&lines=Hi%2C+I'm+Maneesha+Yerraboina+%F0%9F%91%8B;Full-Stack+Web+Developer;React+%26+MERN+Stack;Always+Learning%2C+Always+Building" alt="Typing SVG" />
 
 <p>
-  <a href="https://yerraboinamaneesha.github.io/my-portfolio/"><img src="https://img.shields.io/badge/Portfolio-1A535C?style=for-the-badge&logo=googlechrome&logoColor=white" /></a>
+  <a href="https://maneesha-portfolio-psi.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-1A535C?style=for-the-badge&logo=googlechrome&logoColor=white" /></a>
   <a href="https://github.com/YerraboinaManeesha/YerraboinaManeesha/raw/main/resume.pdf"><img src="https://img.shields.io/badge/Resume-4ECDC4?style=for-the-badge&logo=readdotcv&logoColor=white" /></a>
   <a href="https://www.linkedin.com/in/yerraboina-maneesha"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
 </p>
 </div>
 
 ### 👩‍💻 About Me
-- 🎓 MSc Computer Science graduate — Bhavan's Vivekananda College, Osmania University
-- 🌱 Currently building **full-stack MERN projects** to strengthen my portfolio
-- 💻 Focused on **Full-Stack Web Development (Front-End & Back-End)**
-- 🎯 Actively looking for entry-level **Web Developer** roles (Hyderabad / Remote India)
-- ⚡ I only list what I can confidently talk about in an interview — no exaggeration, just honest work
+- 🎓 MSc Computer Science (8.8 CGPA), Bhavan's Vivekananda College, Osmania University
+- 💻 Full-stack web developer working mainly with the **MERN stack**
+- 🎯 Looking for entry-level **Front-End / Full-Stack Web Developer** roles (Hyderabad / Remote India)
+- ⚡ I only list what I can confidently talk about in an interview
+
+### 💼 Experience
+**Web Development Intern**, Syntecxhub (Remote) · Oct – Nov 2026
+- Built VYBE (real-time chat), SpendWise (expense tracker) and a User Management System REST API
+
+**Full Stack Development Intern**, Thiranex EduTech LLP (Remote) · Sep – Oct 2026
+- Built CaféNova (café ordering platform), Inkora (blog platform) and EventInvite (event invitations)
 
 ---
 
@@ -41,6 +47,11 @@
 <td align="center" width="80"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" width="40" height="40" /><br/><b>GitHub</b></td>
 <td align="center" width="80"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" width="40" height="40" /><br/><b>VS Code</b></td>
 </tr>
+<tr>
+<td align="center" width="80"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tailwindcss/tailwindcss-original.svg" width="40" height="40" /><br/><b>Tailwind</b></td>
+<td align="center" width="80"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/socketio/socketio-original.svg" width="40" height="40" /><br/><b>Socket.IO</b></td>
+<td align="center" width="80"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/streamlit/streamlit-original.svg" width="40" height="40" /><br/><b>Streamlit</b></td>
+</tr>
 </table>
 
 </div>
@@ -53,25 +64,52 @@
 <tr>
 <td width="33%" valign="top">
 
-**🛡️ Maastri**
-Full-stack women's safety & mental health support web app.
-`Flask` `Python` `SQL Server` `HTML5/CSS3/JS`
+**💬 VYBE**
+Real-time chat app with direct and group messaging, plus voice and video calls.
+`React` `Node.js` `Express` `MongoDB` `Socket.IO` `WebRTC`<br/>
+[🔗&nbsp;Live&nbsp;Demo](https://vybe-z326.onrender.com) · [💻&nbsp;Code](https://github.com/YerraboinaManeesha/Syntecxhub_VYBE)
 
 </td>
 <td width="33%" valign="top">
 
-**📚 ComfortLearning**
-Full-stack e-learning marketplace with authentication and session management.
-`Node.js` `Express.js` `MongoDB` `bcrypt.js` `Mongoose`
-[🔗&nbsp;Live&nbsp;Demo](https://comfort-learning.onrender.com)
+**📝 Inkora**
+Blog platform with likes, comments, replies and an admin dashboard.
+`React` `Tailwind CSS` `Node.js` `Express` `MongoDB` `JWT`<br/>
+[🔗&nbsp;Live&nbsp;Demo](https://inkora-pf64.onrender.com) · [💻&nbsp;Code](https://github.com/YerraboinaManeesha/Inkora)
+
+</td>
+<td width="33%" valign="top">
+
+**☕ CaféNova**
+Café ordering platform with an admin panel for menu and order management.
+`HTML5/CSS3/JS` `Node.js` `Express` `MongoDB` `JWT`<br/>
+[🔗&nbsp;Live&nbsp;Demo](https://cafenova-blx4.onrender.com) · [💻&nbsp;Code](https://github.com/YerraboinaManeesha/CafeNova)
+
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+
+**✈️ PlanMyTrip AI**
+AI travel planner with live weather, a budget dashboard and PDF export.
+`Python` `Streamlit` `Groq` `Tavily` `Plotly`<br/>
+[🔗&nbsp;Live&nbsp;Demo](https://planmytrip-ai.streamlit.app/) · [💻&nbsp;Code](https://github.com/YerraboinaManeesha/PlanMyTrip-AI)
+
+</td>
+<td width="33%" valign="top">
+
+**📄 AI Resume Analyser**
+Scores resumes, suggests improvements and compares them with a job description.
+`React` `Vite` `Node.js` `Express` `Gemini API`<br/>
+[🔗&nbsp;Live&nbsp;Demo](https://ai-resume-analyzer-1-yx17.onrender.com) · [💻&nbsp;Code](https://github.com/YerraboinaManeesha/AI-Resume-Analyzer)
 
 </td>
 <td width="33%" valign="top">
 
 **✅ TaskFlow**
-MERN-stack task management app with a Python/FastAPI backend service.
-`React` `Vite` `FastAPI` `MongoDB Atlas`
-[🔗&nbsp;Live&nbsp;Demo](https://taskflow-app-8b7p.onrender.com)
+Task management app with user authentication and password reset.
+`React` `Vite` `FastAPI` `MongoDB Atlas`<br/>
+[🔗&nbsp;Live&nbsp;Demo](https://taskflow-app-8b7p.onrender.com) · [💻&nbsp;Code](https://github.com/YerraboinaManeesha/TaskFlow)
 
 </td>
 </tr>
